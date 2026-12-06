@@ -1,0 +1,42 @@
+ML ZOOMCAMP 2026 - HOMEWORK 9
+SERVERLESS DEEP LEARNING
+FINAL VALIDATION REPORT
+
+Q1: output
+Q2: 200 x 200
+Q3: -1.056
+Q4: 0.728
+Q5: public.ecr.aws/lambda/python:3.13
+Q6: 0.728
+
+Local Inference Probability: 0.7276966571807861
+Lambda Handler Probability: 0.727697
+Docker Inference Probability: 0.727697
+Probability Difference: 0.0000003428
+
+Predicted Class: Straight
+Straight Probability: 72.77%
+Curly Probability: 27.23%
+
+Docker Build Duration: 140.4 seconds
+Docker Disk Usage: 1.25 GB
+Docker Content Size: 344 MB
+Architecture: linux/amd64
+Handler Status Code: 200
+TCP Connection: Successful
+
+[PASS] Environment Setup
+[PASS] Reference Assets Download
+[PASS] SHA-256 Integrity Verification
+[PASS] Dependency Installation
+[PASS] ONNX Model Inspection
+[PASS] Image Preprocessing
+[PASS] Local Model Inference
+[PASS] Official Smoke Test
+[PASS] Lambda Handler Test
+[PASS] Docker Image Build
+[PASS] Docker Container Execution
+[PASS] Docker Lambda Inference
+[PASS] Q4 and Q6 Consistency Test
+
+FINAL STATUS: ALL TECHNICAL TESTS PASSED

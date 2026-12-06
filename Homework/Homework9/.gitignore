@@ -1,0 +1,30 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Reference model assets
+hair_classifier_v1.onnx
+hair_classifier_v1.onnx.data
+sample.jpeg
+
+# IDE configuration
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local runtime diagnostics
+results/docker_lambda_runtime.log
+results/container_state.json
