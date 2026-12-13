@@ -1,0 +1,24 @@
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:9696 (Press CTRL+C to quit)
+INFO:     10.244.0.1:35082 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:35098 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:47730 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:47736 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:56862 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:56868 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:52846 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:52852 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:47722 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:47724 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:42618 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:42626 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:38166 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:38178 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53204 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:53206 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:54240 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:54246 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:58676 - "GET /health HTTP/1.1" 200 OK
+INFO:     10.244.0.1:58688 - "GET /health HTTP/1.1" 200 OK

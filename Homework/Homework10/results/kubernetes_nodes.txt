@@ -1,0 +1,2 @@
+NAME                            STATUS   ROLES           AGE   VERSION
+mlzoomcamp-2026-control-plane   Ready    control-plane   97s   v1.37.0

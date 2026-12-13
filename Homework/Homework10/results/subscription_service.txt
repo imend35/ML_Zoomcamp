@@ -1,0 +1,2 @@
+NAME           TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)   AGE
+subscription   ClusterIP   10.96.94.226   <none>        80/TCP    12s
